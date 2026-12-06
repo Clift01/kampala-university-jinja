@@ -1,0 +1,115 @@
+:root{--g:#174b3a;--g2:#24664d;--gold:#d5ad62;--ink:#17251f;--muted:#65736c;--soft:#f2f6f3;--line:#e1e9e3}*{box-sizing:border-box}body{margin:0;font:16px/1.65 Arial,sans-serif;color:var(--ink)}a{color:inherit;text-decoration:none}.top{background:#103629;color:#e8f0eb;padding:8px 4%;font-size:12px;display:flex;justify-content:space-between}.top a{margin-left:15px}header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid var(--line);padding:12px 4%;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{display:flex;align-items:center;gap:10px;color:var(--g);font-size:14px;letter-spacing:1px;font-weight:bold}.brand img{display:block;width:180px;max-width:100%;height:auto}nav{display:flex;gap:17px;align-items:center;font-size:13px;font-weight:bold}nav a:hover{color:var(--gold)}#menu{display:none}.apply,.btn{display:inline-block;background:var(--g);color:white!important;padding:12px 19px;border-radius:4px;font-weight:bold;border:0;cursor:pointer}.hero{position:relative;isolation:isolate;overflow:hidden;min-height:590px;color:white;display:flex;align-items:center;background:#174b3a}.hero-slides{position:absolute;inset:0;z-index:0}.hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;filter:saturate(.72);transition:opacity 1.3s ease-in-out}.hero-slide.is-active{opacity:1}.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,43,32,.84),rgba(11,43,32,.56) 52%,rgba(11,43,32,.36));pointer-events:none}.wrap{width:min(1160px,92%);margin:auto}.hero .wrap{position:relative;z-index:2;padding:90px 0}.hero label,.subhero label,.section>label,.section label{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1,.subhero h1{font-size:clamp(42px,6vw,78px);line-height:1.04;margin:18px 0}.hero i,.subhero i,.section i{font-family:Georgia,serif;color:var(--gold);font-weight:normal}.hero p{font-size:19px;max-width:620px}.outline{background:transparent;border:1px solid white;margin-left:8px}.quick{display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 12px 30px #153e2a12}.quick a{padding:25px;border-right:1px solid var(--line);display:grid}.quick b{color:#9a7a3e}.quick span{color:var(--muted);font-size:13px}.section{padding:80px 4%}.section h2{font-size:clamp(30px,4vw,48px);line-height:1.15;margin:10px 0 18px}.section p{color:var(--muted)}.two{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.photo{min-height:350px;border-radius:8px;background-size:cover;background-position:center}.campus{background-image:url('assets/campus.svg')}.students{background-image:url('assets/students.svg')}.soft{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.cards article,.formbox{background:white;border:1px solid var(--line);border-radius:8px;padding:25px;box-shadow:0 7px 24px #173b2910}.cards h3{margin:10px 0}.cards p{font-size:14px}.cards a,.content a{color:var(--g);font-weight:bold}.cta{padding:55px 4%;background:var(--g2);color:white;text-align:center}.cta p{color:#e0ece4}.light{background:white;color:var(--g)!important}.subhero{padding:70px 0;background:linear-gradient(110deg,#143e30,#24664d);color:white}.subhero p{color:#e0ebe4}.content{max-width:1000px;margin:auto}.content h2{font-size:28px;margin-top:30px}.formbox{max-width:650px;width:100%;margin:auto}.formbox form{display:grid;gap:13px}.formbox label{display:grid;gap:5px;font-size:14px;font-weight:bold;color:var(--ink)}input,textarea,select{font:inherit;padding:11px;border:1px solid #cbd8ce;border-radius:4px;width:100%}.success,.error,.notice{padding:13px;background:#e9f7ed;color:#175d35;border-radius:4px}.error{background:#fff0ef;color:#9d2821}.notice{background:#fff7e6;color:#6b5125}.hp{position:absolute;left:-9999px}.foot{background:#0f2d24;color:#d9e5dd;padding:55px 4%;display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:25px}.foot a{display:block;margin:8px 0}.foot p{color:#b9c9bf}.copy{background:#0f2d24;color:#aabbb0;border-top:1px solid #ffffff22;margin:0;padding:18px 4%;font-size:12px}.narrow{max-width:570px}.adminhead{display:flex;justify-content:space-between;align-items:center}.adminforms{grid-template-columns:1fr 1fr}.adminforms form{display:grid;gap:10px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left}
+@media(max-width:1000px){#menu{display:block;border:0;background:white;font-size:24px;color:var(--g)}nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:20px 4%;flex-direction:column;align-items:stretch}nav.open{display:flex}header{position:sticky}.quick{grid-template-columns:1fr 1fr}.quick a:nth-child(2){border:0}.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.hero{min-height:520px}.hero .wrap{padding:65px 0}.quick{grid-template-columns:1fr 1fr}.quick a{padding:15px}.section{padding:55px 5%}.cards,.adminforms{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.outline{margin:12px 0 0}.top{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+.cards article:nth-child(1){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/life.jpeg') center/cover;color:#fff;border-color:#ffffff55}
+.cards article:nth-child(2){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/Smiling%20at%20the%20Office%20Desk.png') center/cover;color:#fff;border-color:#ffffff55;background-position:center top}
+.cards article:nth-child(3){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/pc.jpeg') center/cover;color:#fff;border-color:#ffffff55}
+.cards article p,.cards article a{color:#fff}
+.leader-profile-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.leader-profile-card{display:flex;align-items:center;gap:16px;min-width:0;margin:0;padding:16px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 7px 24px #173b2910}
+.leader-profile-card img{display:block;flex:0 0 140px;width:140px;height:180px;object-fit:cover;object-position:center;border-radius:6px}
+.leader-profile-card p{margin:0 0 6px;color:var(--g);font-weight:bold}
+.leader-profile-card h3{margin:0;font-size:20px;overflow-wrap:anywhere}
+@media(max-width:800px){.leader-profile-card{gap:10px;padding:12px}.leader-profile-card img{flex-basis:95px;width:95px;height:130px}.leader-profile-card h3{font-size:17px}}
+@media(max-width:600px){.leader-profile-list{grid-template-columns:1fr}.leader-profile-card{align-items:flex-start;flex-direction:row}.leader-profile-card img{flex-basis:110px;width:110px;height:140px}}
+.footer-logo{display:block;width:220px;max-width:100%;height:auto;margin-bottom:16px}
+.programme-card--reveal{overflow:hidden}
+.programme-card--reveal>*{opacity:0;transform:translateX(-26px);transition:opacity .55s ease,transform .55s ease}
+.programme-card--reveal.is-visible>*{opacity:1;transform:translateX(0)}
+.programme-card--reveal.is-visible>*:nth-child(2){transition-delay:.08s}
+.programme-card--reveal.is-visible>*:nth-child(3){transition-delay:.16s}
+.programme-card--reveal.is-visible>*:nth-child(4){transition-delay:.24s}
+.chapter-carousel{height:350px;position:relative;overflow:hidden;background:#fff}
+.chapter-carousel-track{display:flex;width:300%;height:100%;transition:transform .8s ease-in-out}
+.chapter-carousel-image{flex:0 0 33.333333%;width:33.333333%;height:100%;object-fit:cover}
+.chapter-carousel-logo{object-fit:contain;padding:32px;background:#fff}
+@media(prefers-reduced-motion:reduce){.chapter-carousel-track{transition:none}}
+.campus-gallery{position:relative;overflow:hidden}
+.campus-gallery-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease-in-out}
+.campus-gallery-slide.is-active{opacity:1;animation:campus-image-zoom 7s ease-out forwards}
+@keyframes campus-image-zoom{from{transform:scale(1)}to{transform:scale(1.14)}}
+@media(prefers-reduced-motion:reduce){.campus-gallery-slide{animation:none;transition:none}}
+.subhero.about-hero{background:linear-gradient(110deg,rgba(20,62,48,.88),rgba(36,102,77,.68)),url('assets/com.jpeg') center/cover}
+.subhero.student-life-hero{background:linear-gradient(110deg,rgba(20,62,48,.84),rgba(36,102,77,.62)),url('rem.jpeg') center/cover}
+.subhero.research-hero{background:linear-gradient(110deg,rgba(20,62,48,.84),rgba(36,102,77,.62)),url('lib1.jpeg') center/cover}
+.subhero.news-hero{position:relative;isolation:isolate;overflow:hidden;background:#174b3a}
+.news-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(110deg,rgba(20,62,48,.84),rgba(36,102,77,.62));pointer-events:none}
+.news-hero .wrap{position:relative;z-index:2}
+.news-hero-slides{position:absolute;inset:0;z-index:0}
+.news-hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease-in-out}
+.news-hero-slide.is-active{opacity:1;animation:news-hero-zoom 8s linear forwards}
+@keyframes news-hero-zoom{from{transform:scale(1)}to{transform:scale(1.14)}}
+@media(prefers-reduced-motion:reduce){.news-hero-slide{transition:none}.news-hero-slide.is-active{animation:none}}
+.news-feature-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards article.academic-calendar-card,.cards article.campus-events-card{padding:25px;background:#fff;color:var(--ink);border:1px solid var(--line)}
+.cards article.academic-calendar-card h3,.cards article.campus-events-card h3,.cards article.academic-calendar-card p,.cards article.campus-events-card p{color:var(--ink)}
+.calendar-widget{margin-top:18px}
+.calendar-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.calendar-header h4{margin:0;color:var(--g);font-size:17px}
+.calendar-nav{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--g);font-size:24px;line-height:1;cursor:pointer}
+.calendar-nav:hover{background:var(--soft)}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.calendar-weekdays{margin-bottom:5px;color:var(--muted);font-size:12px;font-weight:bold}
+.calendar-day{display:grid;place-items:center;min-height:34px;border-radius:50%;font-size:13px}
+.calendar-day.is-today{background:var(--g);color:#fff;font-weight:bold}
+.calendar-note{margin:15px 0 0;font-size:13px}
+.cards article.campus-events-card{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;overflow:hidden;background:#174b3a}
+.cards article.campus-events-card::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,35,27,.12),rgba(12,35,27,.8));pointer-events:none}
+.cards article.campus-events-card h3,.cards article.campus-events-card p{position:relative;z-index:2;color:#fff}
+.campus-event-gallery{position:absolute;inset:0;z-index:0;height:auto;margin:0;overflow:hidden;border-radius:inherit;background:var(--soft)}
+.campus-event-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out}
+.campus-event-slide.is-active{opacity:1;animation:campus-event-zoom 6.5s linear forwards}
+@keyframes campus-event-zoom{from{transform:scale(1)}to{transform:scale(1.14)}}
+@media(max-width:600px){.news-feature-cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.campus-event-slide{transition:none}.campus-event-slide.is-active{animation:none}}
+.cards article.student-life-feature{background-position:center;background-size:cover;background-repeat:no-repeat;color:#fff;border-color:#ffffff55}
+.cards article.student-life-feature h3,.cards article.student-life-feature p{color:#fff}
+.cards article.student-life-guild{background-image:linear-gradient(180deg,rgba(12,35,27,.45),rgba(12,35,27,.82)),url('guild.jpeg')}
+.cards article.student-life-library{background-image:linear-gradient(180deg,rgba(12,35,27,.45),rgba(12,35,27,.82)),url('lib2.jpeg')}
+.cards article.student-life-accommodation{background-image:linear-gradient(180deg,rgba(12,35,27,.45),rgba(12,35,27,.82)),url('accom.jpeg')}
+.programme-directory>details{padding:25px;border:1px solid #ffffff55;border-radius:8px;box-shadow:0 7px 24px #173b2910;color:#fff}
+.programme-directory>details:nth-child(1){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/life.jpeg') center/cover}
+.programme-directory>details:nth-child(2){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/Smiling%20at%20the%20Office%20Desk.png') center/cover}
+.programme-directory>details:nth-child(3){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/pc.jpeg') center/cover}
+.programme-directory>details[open]{grid-column:1/-1}
+.programme-category summary{cursor:pointer;list-style:none}
+.programme-category summary::-webkit-details-marker{display:none}
+.programme-category summary h3{margin:0 0 10px;color:#fff}
+.programme-category summary p{color:#fff}
+.programme-toggle{display:inline-block;margin-top:8px;font-weight:bold}
+.programme-toggle::after{content:" +"}
+.programme-category[open] .programme-toggle::after{content:" −"}
+.programme-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 24px;margin:20px 0 0;padding:20px 0 0 22px;border-top:1px solid #ffffff66}
+.programme-list li{padding-left:4px;color:#fff}
+@media(max-width:1000px){.programme-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.programme-list{grid-template-columns:1fr}}
+.faculty-directory>details{padding:24px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 7px 24px #173b2910}
+.faculty-directory>details[open]{grid-column:1/-1}
+.faculty-card summary{cursor:pointer;list-style:none}
+.faculty-card summary::-webkit-details-marker{display:none}
+.faculty-card summary h3{margin:0 0 8px;color:var(--g)}
+.faculty-toggle{color:var(--g);font-weight:bold}
+.faculty-toggle::after{content:" +"}
+.faculty-card[open] .faculty-toggle::after{content:" −"}
+.faculty-course-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.faculty-course-group h4{margin:0 0 10px;color:var(--g)}
+.faculty-course-group ul{margin:0;padding-left:20px}
+.faculty-course-group li{margin:6px 0}
+.faculty-directory>details:nth-child(1){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/life.jpeg') center/cover;color:#fff}
+.faculty-directory>details:nth-child(2){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/Smiling%20at%20the%20Office%20Desk.png') center/cover;color:#fff}
+.faculty-directory>details:nth-child(3){background:linear-gradient(180deg,rgba(12,35,27,.5),rgba(12,35,27,.82)),url('assets/pc.jpeg') center/cover;color:#fff}
+.faculty-directory>details:nth-child(4){background:linear-gradient(110deg,var(--g),var(--g2));color:#fff}
+.faculty-card summary h3,.faculty-course-group h4{color:#fff}
+.faculty-course-group a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.faculty-course-group a:hover{color:var(--gold)}
+@media(max-width:1000px){.faculty-course-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.faculty-course-groups{grid-template-columns:1fr}}
+.subhero.sliding-hero{position:relative;isolation:isolate;overflow:hidden;background:#174b3a}
+.sliding-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(110deg,rgba(20,62,48,.84),rgba(36,102,77,.62))}
+.sliding-hero .wrap{position:relative;z-index:2}
+.sliding-hero-track{position:absolute;top:0;left:-300vw;z-index:0;display:flex;width:600vw;height:100%;animation:sliding-hero-move 36s linear infinite}
+.sliding-hero-track img{flex:0 0 calc(100% / 6);width:calc(100% / 6);height:100%;object-fit:cover}
+.admissions-sliding-hero .sliding-hero-track{animation-duration:54s}
+@keyframes sliding-hero-move{to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.sliding-hero-track{animation:none}}
